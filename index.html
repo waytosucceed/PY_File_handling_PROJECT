@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width: device-width, initial-scale=1.0">
+    <title>PROJECT</title>
+    <link rel="icon" type="image/x-icon" href="Logo_last.png" />
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffde57;
+            text-align: center;
+            color: #333;
+            word-wrap: break-word;
+        }
+
+        .header {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            padding: 5px 30px;
+            background-color: white;
+            text-align: left;
+        }
+
+        .logo {
+            width: 5%;
+        }
+
+        img {
+            vertical-align: middle;
+        }
+
+        .header-image {
+            width: 30%;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            margin: 1rem 2rem;
+            padding: 1rem;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #007bff;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin: 20px 2rem;
+        }
+
+        .highlight {
+            background: #eee;
+            padding: 10px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .image-container {
+            margin: 20px 0;
+        }
+
+        .image-container img {
+            width: 100%;
+            max-width: 250px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .footer {
+            background: #007bff;
+            color: #fff;
+            padding: 10px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background-color: #0056b3;
+        }
+
+        ol {
+            li {
+                margin-bottom: 0.7rem;
+            }
+        }
+
+        .instruction-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .instruction-img {
+            width: 100%;
+            height: auto;
+        }
+
+        /* Modal styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.4);
+            justify-content: center;
+            align-items: center;
+            overflow: auto;
+        }
+
+        .modal-content {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 800px;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .close:hover,
+        .close:focus {
+            color: #000;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        /* Style for hidden image */
+        .hidden-image {
+            display: none;
+            margin-top: 20px;
+            max-width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+    <!-- <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;margin-top: 0;">
+        <br>👉🏽<a href="https://github.com/WayToSucceed-Coding/Class-27-Project-Template.git" target="_blank" class="">Click To Get Images</a>
+    </p> -->
+    <div class="container">
+
+        <h1>File Word Counter</h1>
+        <p style="font-size: 1.5rem;text-align: left;">
+            Write a Python program that counts the total number of words in a text file. You will read the content of a file named <b>story.txt</b>, calculate how many words it contains, and then save the result in a new file called <b>wordcount.txt</b>. 
+
+
+        </p>
+
+        
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b><u>Here are the steps you need to follow:</u></b>
+
+            <br> <br>
+
+            <b>Step 1: Open the Project Template</b>
+            <br>Download the folder project template in Visual Studio Code.
+<br>This folder contains:
+
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li><b>story.txt →</b> the text file with the sample story.</li>
+            <li><b>main.py →</b> an empty Python file.</li>
+
+        </ul>
+
+        </p>
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 2: Open story.txt in Read Mode</b>
+            <ul style="font-size: 1.5rem;text-align: left;">
+                <li>In main.py, use a <b>with open("story.txt", "r") as file</b>: block.</li>
+            </ul>
+
+        </p>
+
+        
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 3: Read the Entire File Content</b>
+<br>Inside the <b>with</b> block, read the entire content of <b>story.txt</b> using <b>file.read()</b> and store it in a variable named <b>content</b>.
+
+<br><br><b>Step 4: Split the Content into Words</b>
+<br>Outside the <b>with</b> block, use <b>content.split()</b> content into individual words. Store the result in a variable named <b>words_list</b>.
+
+<br><br><b>Step 5: Count the Number of Words</b>
+<br>Calculate the total number of words by finding the length of <b>words_list</b> using <b>len()</b>. Store this value in a variable named <b>word_count</b>.
+
+<br><br><b>Step 6: Open wordcount.txt in Write Mode</b>
+<br>Use a <b>with open("wordcount.txt", "w") as file:</b> block.
+
+<br><br><b>Step 7: Write the Word Count to wordcount.txt</b>
+<br>Inside the <b>with</b> block, write a single line to <b>wordcount.txt</b> in the following format using <b>file.write():</b>
+<br>"The total number of words in story.txt is X."
+<br>Replace X with the value stored in word_count.
+
+<br><br><b>Step 8: Print Success Message</b>
+<br>Outside the <b>with</b> block, print a message: <b>"Word count has been successfully written to wordcount.txt"</b>
+        </p>
+
+
+
+        
+
+
+
+        <!-- <br><img style="width: 60%;" src="./images/Image_28.png" alt="" class=""> -->
+
+        <div  style="display: flex; justify-content: center;margin-bottom: 2%; gap: 10%; font-size: 1.6rem;">
+            <a href="https://github.com/WayToSucceed-Coding/File-World-Counter-Template.git" target="_blank" class="button">👉 Lets Start</a>
+        <!-- <a href="https://github.com/WayToSucceed-Coding/full_body_detection_template.git" target="_blank" class="button">👉 CLICK TO GET IMAGES</a> -->
+        </div>
+        <div style="text-align: left;">
+            <button class="button" id="showImageBtn">Sample Output</button>
+        </div>
+
+        <!-- Hidden Images -->
+
+        <img style="width: 60%;" src="1.gif" alt="Sample GIF" id="sampleImage1" class="hidden-image">
+
+    </div>
+
+    <script>
+        // Get the image and button elements
+
+        var image1 = document.getElementById("sampleImage1");
+
+        var button = document.getElementById("showImageBtn");
+
+        // When the user clicks the button, toggle the visibility of both images
+        button.onclick = function () {
+            if (image1.style.display === "none" || image1.style.display === "") {
+
+                image1.style.display = "block"; // Show the second image
+            } else {
+
+                image1.style.display = "none"; // Hide the first image
+                // Hide the second image
+            }
+        }
+    </script>
+
+</body>
+
+</html>
